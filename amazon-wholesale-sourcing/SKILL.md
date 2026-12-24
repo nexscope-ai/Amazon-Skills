@@ -59,3 +59,15 @@ More e-commerce skills: [nexscope-ai/eCommerce-Skills](https://github.com/nexsco
 Amazon-specific skills: [nexscope-ai/Amazon-Skills](https://github.com/nexscope-ai/Amazon-Skills)
 
 Built by [Nexscope](https://www.nexscope.ai/?co-from=skill) — your AI assistant for smarter e-commerce decisions.
+
+## Pre-order verification checklist
+
+Before paying a deposit or confirming a wholesale order, verify in writing:
+
+- [ ] **Written spec sheet** — materials, dimensions, weight, colors, packaging and labeling agreed in a document, not only in chat.
+- [ ] **Golden sample** — a pre-production sample approved and kept as the reference for mass production and inspection.
+- [ ] **IP and brand authorization** — trademark/patent status checked; written authorization if the product carries any third-party brand.
+- [ ] **Compliance documents** — test reports/certificates required for the destination marketplace and country are valid and match the exact SKU.
+- [ ] **Incoterms and total landed cost** — trade term (e.g. FOB/DDP), freight, duties and fees itemized so the unit cost is known before committing.
+- [ ] **Inspection plan** — who inspects (in-house or third party), at what stage, and the acceptable defect rate (AQL) agreed before production ends.
+- [ ] **Payment and remedy terms** — deposit/balance milestones, lead time, and what happens (rework, refund, discount) if goods fail inspection.
