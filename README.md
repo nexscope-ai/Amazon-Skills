@@ -1,6 +1,8 @@
-![Amazon Skills Banner](./banner.png)
+[![Amazon Skills Banner](./banner.png)](https://www.nexscope.ai/?co-from=github&utm_source=github&utm_medium=referral&utm_campaign=amazon-skills&utm_content=readme_banner)
 
 <div align="center">
+
+[**Official Website · nexscope.ai ↗**](https://www.nexscope.ai/?co-from=github&utm_source=github&utm_medium=referral&utm_campaign=amazon-skills&utm_content=official_website_text)
 
 # Amazon Skills by Nexscope
 
